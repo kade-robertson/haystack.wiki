@@ -5,8 +5,8 @@ Operation | Desription
  * | Multiplies the top two values on the stack
  D | Divides the top value from the second to top value
  i | Take input from user
- o | Output as number
- c | Output as character
+ o | Output the top of the stack
+ c | Cast to char and then print
  d | Duplicate the top value on the stack
  @ | Move the top value to the back of the stack
  [ | Test the top value is greater than second to top value
