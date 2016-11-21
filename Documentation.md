@@ -24,4 +24,6 @@ Operation | Desription
  ? | Evaluates the truthiness of the top value of the stack. <sup>[1]</sup>
  " | Surrounds what will become a string, that is pushed to the stack.
 
-<sup>[1]</sup> If the question marked is moved into, the condition decides where it goes next. It will continue in the current direction if the condition is true, if it is false it will change direction as follows: `right --> down, left --> up, down --> right, up --> left`.
+<sup>[1]</sup> If the question marked is moved into, the condition decides where it goes next. It will continue in the current direction if the condition is true, if it is false it will change direction as follows: 
+
+`right --> down, left --> up, down --> right, up --> left`.
