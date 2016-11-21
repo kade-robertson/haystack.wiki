@@ -7,6 +7,8 @@ Operation | Desription
  * | Multiplies the top two values on the stack
  a | Push the lowercase alphabet on the stack
  A | Push the uppercase alphabet on the stack
+ b | Pop, then push the binary representation of the number
+ B | Pop, then push the integer representation of the binary string
  c | Cast to char and then print
  C | Cast to char and then print followed by a newline
  d | Duplicate the top value on the stack
