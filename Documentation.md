@@ -17,6 +17,8 @@ Operation | Desription
 ` I `| Take raw input from user
 ` l `| Test the top value is greater than second to top value
 ` L `| Test the top value is less than second to top value
+` m `| Takes the minimum of the top list/string
+` M `| Takes the maxiumum of the top list/string
 ` o `| Output the top of the stack
 ` O `| Output the top of the stack followed by a newline
 ` @ `| Move the top value to the back of the stack
