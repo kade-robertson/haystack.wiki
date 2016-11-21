@@ -5,16 +5,19 @@ Operation | Desription
  + | Adds the top two values on the stack
  - | Subtracts the top value from the second to top value
  * | Multiplies the top two values on the stack
- D | Divides the top value from the second to top value
- i | Take input from user
- o | Output the top of the stack
- O | Output the top of the stack followed by a newline
+ a | Push the lowercase alphabet on the stack
+ A | Push the uppercase alphabet on the stack
  c | Cast to char and then print
  C | Cast to char and then print followed by a newline
  d | Duplicate the top value on the stack
- @ | Move the top value to the back of the stack
+ D | Divides the top value from the second to top value
+ i | Take input from user
+ I | Take raw input from user
  l | Test the top value is greater than second to top value
  L | Test the top value is less than second to top value
+ o | Output the top of the stack
+ O | Output the top of the stack followed by a newline
+ @ | Move the top value to the back of the stack
  = | Tests equality between top two values
  , | Discard the top value
  ; | Swap the two top values
