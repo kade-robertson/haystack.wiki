@@ -2,36 +2,36 @@
 
 Operation | Desription
 ---|-----------
- + | Adds the top two values on the stack
- - | Subtracts the top value from the second to top value
- * | Multiplies the top two values on the stack
- a | Push the lowercase alphabet on the stack
- A | Push the uppercase alphabet on the stack
- b | Pop, then push the binary representation of the number
- B | Pop, then push the integer representation of the binary string
- c | Cast to char and then print
- C | Cast to char and then print followed by a newline
- d | Duplicate the top value on the stack
- D | Divides the top value from the second to top value
- i | Take input from user
- I | Take raw input from user
- l | Test the top value is greater than second to top value
- L | Test the top value is less than second to top value
- o | Output the top of the stack
- O | Output the top of the stack followed by a newline
- @ | Move the top value to the back of the stack
- = | Tests equality between top two values
- , | Discard the top value
- ; | Swap the two top values
- > | Moves right
- < | Moves left
- v | Moves down
- ^ | Moves up
- \ | Reflects the direction of flow.
- / | Reflects the direction of flow.
-0-9| Reads a numerical string that ends at the first non-numeric character, and pushes to stack.
- ? | Evaluates the truthiness of the top value of the stack. <sup>[1]</sup>
- " | Surrounds what will become a string, that is pushed to the stack.
+` + `| Adds the top two values on the stack
+` - `| Subtracts the top value from the second to top value
+` * `| Multiplies the top two values on the stack
+` a `| Push the lowercase alphabet on the stack
+` A `| Push the uppercase alphabet on the stack
+` b `| Pop, then push the binary representation of the number
+` B `| Pop, then push the integer representation of the binary string
+` c `| Cast to char and then print
+` C `| Cast to char and then print followed by a newline
+` d `| Duplicate the top value on the stack
+` D `| Divides the top value from the second to top value
+` i `| Take input from user
+` I `| Take raw input from user
+` l `| Test the top value is greater than second to top value
+` L `| Test the top value is less than second to top value
+` o `| Output the top of the stack
+` O `| Output the top of the stack followed by a newline
+` @ `| Move the top value to the back of the stack
+` = `| Tests equality between top two values
+` , `| Discard the top value
+` ; `| Swap the two top values
+` > `| Moves right
+` < `| Moves left
+` v `| Moves down
+` ^ `| Moves up
+` \ `| Reflects the direction of flow.
+` / `| Reflects the direction of flow.
+`0-9`| Reads a numerical string that ends at the first non-numeric character, and pushes to stack.
+` ? `| Evaluates the truthiness of the top value of the stack. <sup>[1]</sup>
+` " `| Surrounds what will become a string, that is pushed to the stack.
 
 <sup>[1]</sup> If the question marked is moved into, the condition decides where it goes next. It will continue in the current direction if the condition is true, if it is false it will change direction as follows: 
 
