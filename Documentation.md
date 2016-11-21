@@ -13,6 +13,8 @@ Operation | Desription
 ` C `| Cast to char and then print followed by a newline
 ` d `| Duplicate the top value on the stack
 ` D `| Divides the top value from the second to top value
+` e `| Pop, then push the enumeration of the string or list
+` E `| Pop, then push the denumeration of the list of pairs
 ` i `| Take input from user
 ` I `| Take raw input from user
 ` l `| Test the top value is greater than second to top value
