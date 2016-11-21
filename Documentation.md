@@ -1,3 +1,5 @@
+***This is for the new version of Haystack.***
+
 Operation | Desription
 ---|-----------
  + | Adds the top two values on the stack
@@ -6,11 +8,13 @@ Operation | Desription
  D | Divides the top value from the second to top value
  i | Take input from user
  o | Output the top of the stack
+ O | Output the top of the stack followed by a newline
  c | Cast to char and then print
+ C | Cast to char and then print followed by a newline
  d | Duplicate the top value on the stack
  @ | Move the top value to the back of the stack
- [ | Test the top value is greater than second to top value
- ] | Test the top value is less than second to top value
+ l | Test the top value is greater than second to top value
+ L | Test the top value is less than second to top value
  = | Tests equality between top two values
  , | Discard the top value
  ; | Swap the two top values
