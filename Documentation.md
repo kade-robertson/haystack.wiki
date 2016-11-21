@@ -3,7 +3,7 @@ Operation | Desription
  + | Adds the top two values on the stack
  - | Subtracts the top value from the second to top value
  * | Multiplies the top two values on the stack
- / | Divides the top value from the second to top value <sup>[1]</sup>
+ D | Divides the top value from the second to top value
  i | Take input from user
  o | Output as number
  c | Output as character
@@ -19,11 +19,9 @@ Operation | Desription
  v | Moves down
  ^ | Moves up
  \ | Reflects the direction of flow.
- / | Reflects the direction of flow. <sup>[1]</sup>
+ / | Reflects the direction of flow.
 0-9| Pushes the numerical value onto the stack.
- ? | Evaluates the truthiness of the top value of the stack. <sup>[2]</sup>
+ ? | Evaluates the truthiness of the top value of the stack. <sup>[1]</sup>
  " | Surrounds what will become a string, that is pushed to the stack.
 
-<sup>[1]</sup> I am aware of the fact that this operator probably doesn't work since it has been duplicated.
-
-<sup>[2]</sup> If the question marked is moved into horizontally, truthy values follow the path directly above it, and falsy values follow the path directly below it. Similarly, if it is moved into vertically, truthy values follow the path to the right, and falsy values follow the path to the left.
+<sup>[1]</sup> If the question marked is moved into, the condition decides where it goes next. It will continue in the current direction if the condition is true, if it is false it will change direction as follows: `right --> down, left --> up, down --> right, up --> left`.
