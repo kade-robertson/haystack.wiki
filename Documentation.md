@@ -24,7 +24,7 @@ Operation | Desription
  ^ | Moves up
  \ | Reflects the direction of flow.
  / | Reflects the direction of flow.
-0-9| Pushes the numerical value onto the stack.
+0-9| Reads a numerical string that ends at the first non-numeric character, and pushes to stack.
  ? | Evaluates the truthiness of the top value of the stack. <sup>[1]</sup>
  " | Surrounds what will become a string, that is pushed to the stack.
 
