@@ -20,17 +20,21 @@ Operation | Desription
 ` L `| Pop 2, then do a greater-than comparison and push
 ` m `| Pop, then take the minimum of the top list/string and push
 ` M `| Pop, then take the maximum of the top list/string and push
+` n `| Pop, then round to the nearest integer and push
+` N `| Pop, then truncate decimal points and push
 ` o `| Output the top of the stack
 ` O `| Output the top of the stack followed by a newline
 ` r `| Pop, then push the range `(1, n)`
 ` R `| Pop, then push the range `[1, n]`
-` z `| Pop 2, then push the zipped list of the two lists.
-` Z `| Pop 2, then push the zipped list of the two lists, padding to longest.
-` + `| Adds the top two values on the stack
-` - `| Subtracts the top value from the second to top value
-` * `| Multiplies the top two values on the stack
+` z `| Pop 2, then push the zipped list of the two lists
+` Z `| Pop 2, then push the zipped list of the two lists, padding to longest
+` + `| Pop 2, then push a + b
+` - `| Pop 2, then push a - b
+` * `| Pop 2, then push a * b
 ` @ `| Move the top value to the back of the stack
-` = `| Tests equality between top two values
+` = `| Pop 2, then push a == b
+` % `| Pop 2, then push a % b
+` ~ `| Pop, then push sqrt(a)
 ` , `| Discard the top value
 ` ; `| Swap the two top values
 ` > `| Moves right
