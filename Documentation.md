@@ -24,7 +24,7 @@ Operation | Desription
 ` N `| Pop, then truncate decimal points and push
 ` o `| Output the top of the stack
 ` O `| Output the top of the stack followed by a newline
-` r `| Pop, then push the range `(1, n)`
+` r `| Pop, then push the range `[0, n)`
 ` R `| Pop, then push the range `[1, n]`
 ` z `| Pop 2, then push the zipped list of the two lists
 ` Z `| Pop 2, then push the zipped list of the two lists, padding to longest
